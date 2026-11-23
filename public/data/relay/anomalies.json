@@ -739,42 +739,42 @@
   },
   {
     "start": "2025-08-31",
-    "end": "2026-07-12",
+    "end": "2026-07-15",
     "countries": 196,
     "leadShare": 0.264,
     "basis": "sustained",
     "top": [
       {
         "cc": "us",
-        "excess": 217847881
+        "excess": 217951611
       },
       {
         "cc": "de",
-        "excess": 141810851
+        "excess": 141840153
       },
       {
         "cc": "fr",
-        "excess": 45188536
+        "excess": 45052800
       },
       {
         "cc": "ca",
-        "excess": 32012781
+        "excess": 31964324
       },
       {
         "cc": "in",
-        "excess": 29059518
+        "excess": 29076108
       },
       {
         "cc": "nl",
-        "excess": 26514386
+        "excess": 26769127
       },
       {
         "cc": "it",
-        "excess": 21843861
+        "excess": 21802131
       },
       {
         "cc": "ma",
-        "excess": 17699755
+        "excess": 17606250
       }
     ]
   },
