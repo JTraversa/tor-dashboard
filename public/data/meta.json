@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T19:27:45.105Z",
+  "lastUpdated": "2026-11-30T20:29:29.490Z",
   "dataSource": "https://metrics.torproject.org/",
   "relay": {
     "countries": [
@@ -270,14 +270,14 @@
       "fr",
       "gb",
       "fi",
-      "in",
       "ca",
+      "in",
       "es"
     ],
     "totalCountries": 258,
     "firstDate": "2011-03-06",
-    "lastDate": "2026-11-19",
-    "dataPoints": 5460
+    "lastDate": "2026-11-27",
+    "dataPoints": 5468
   },
   "bridge": {
     "countries": [
@@ -550,8 +550,8 @@
     ],
     "totalCountries": 254,
     "firstDate": "2011-09-21",
-    "lastDate": "2026-11-19",
-    "dataPoints": 5433
+    "lastDate": "2026-11-27",
+    "dataPoints": 5441
   },
   "countries": [
     "ad",
@@ -821,8 +821,8 @@
     "fr",
     "gb",
     "fi",
-    "in",
     "ca",
+    "in",
     "es"
   ],
   "totalCountries": 258
