@@ -746,35 +746,35 @@
     "top": [
       {
         "cc": "us",
-        "excess": 217897321
+        "excess": 217859273
       },
       {
         "cc": "de",
-        "excess": 141947988
+        "excess": 141992351
       },
       {
         "cc": "fr",
-        "excess": 44752182
+        "excess": 44745684
       },
       {
         "cc": "ca",
-        "excess": 31931988
+        "excess": 31901767
       },
       {
         "cc": "in",
-        "excess": 29107120
+        "excess": 29189720
       },
       {
         "cc": "nl",
-        "excess": 26489458
+        "excess": 26488090
       },
       {
         "cc": "it",
-        "excess": 21480488
+        "excess": 21477410
       },
       {
         "cc": "ma",
-        "excess": 17570925
+        "excess": 17551688
       }
     ]
   },
